@@ -1,6 +1,9 @@
-name: .venv
+name: first_repo_venv
 channels:
+ - conda-forge
  - nodefaults
 dependencies:
+ - python=3.12
  - polars
  - numpy
+ - pip

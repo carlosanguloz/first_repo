@@ -1,7 +1,7 @@
 import polars as pl
 import numpy as np
 
-def aggregate_to_household_level(df: pl.DataFrame):
+def f_aggregate_to_household_level(df: pl.DataFrame):
     """
     Processes a Polars DataFrame and returns a
     Polars DataFrame aggregated to household level.
@@ -25,4 +25,4 @@ def aggregate_to_household_level(df: pl.DataFrame):
          .alias("main_earner_female")
      ])
      .sort("household_id"))
-    processed_df
+    return processed_df
